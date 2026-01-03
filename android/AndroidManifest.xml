@@ -1,0 +1,22 @@
+// =========================
+// FILE: android/AndroidManifest.xml
+// =========================
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.vn.superapp">
+
+    <uses-permission android:name="android.permission.INTERNET"/>
+
+    <application
+        android:allowBackup="true"
+        android:label="VN Super App"
+        android:theme="@style/Theme.AppCompat.Light.NoActionBar">
+
+        <activity android:name=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+
+    </application>
+</manifest>

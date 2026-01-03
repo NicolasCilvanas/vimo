@@ -1,0 +1,7 @@
+# =========================
+FILE: .gitignore
+# =========================
+.DS_Store
+/build
+/.idea
+/.gradle

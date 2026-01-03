@@ -1,0 +1,13 @@
+/* =========================
+FILE: web/assets/css/page.css
+========================= */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  padding: 12px;
+}
+
+.card:active {
+  background: #eee;
+}
