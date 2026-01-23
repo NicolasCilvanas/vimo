@@ -2,6 +2,10 @@
 # FILE: README.md
 # =========================
 
+⚠ This repository currently contains architecture and documentation only.
+Source code is not included.
+
+
 VN Super App  
 Web 核心 + Android / iOS WebView 壳  
 V0.1 调试版本
