@@ -1,6 +1,7 @@
 # =========================
 # FILE: README.md
 # =========================
+![License](https://img.shields.io/badge/License-MIT-yellow.svg)
 
 ⚠ This repository currently contains architecture and documentation only.
 Source code is not included.
